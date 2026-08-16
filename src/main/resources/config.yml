@@ -1,0 +1,10 @@
+# How often (in seconds) to send announcements to the server
+message-interval: 300
+
+# Whether to cycle through announcements in random order
+send-in-random-order: true
+
+# Worlds in which announcements will be broadcast
+# Leave empty to allow all worlds
+enabled-worlds:
+  - 'world'

@@ -1,0 +1,28 @@
+prefix: '<dark_gray>[<gradient:#ff6b6b:#ffd93d>GianAnnouncer</gradient><dark_gray>] </dark_gray>'
+
+general:
+  player-only: '<red>Only players can run this command.'
+  no-permission: '<red>You do not have permission to do this.'
+
+commands:
+  usage: '<yellow>Usage: <gray>/ga <list|send|reload|toggle>'
+
+  list:
+    header: '<yellow>Announcements <gray>(<white><count></white>):</gray>'
+    entry: '  <gray>- <white><key></white>'
+    empty: '<gray>There are no announcements configured.'
+
+  send:
+    success: '<green>Sent <white><announcement></white> to <white><count></white> player(s).'
+    not-found: '<red>No announcement found with key: <white><key></white>.'
+
+  reload:
+    success: '<green>GianAnnouncer configuration reloaded successfully.'
+
+  toggle:
+    enabled: '<green>Announcements are now <bold>enabled</bold> for you.'
+    disabled: '<yellow>Announcements are now <bold>disabled</bold> for you.'
+    enabled-other-sender: '<green>Announcements enabled for <white><player></white>.'
+    disabled-other-sender: '<yellow>Announcements disabled for <white><player></white>.'
+    enabled-other-target: '<green>An admin enabled announcements for you.'
+    disabled-other-target: '<yellow>An admin disabled announcements for you.'

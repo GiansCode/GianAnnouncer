@@ -1,0 +1,25 @@
+announcements:
+  'example':
+    sound:
+      enabled: true
+      sound: 'entity.player.levelup'
+      volume: 1.0
+      pitch: 1.0
+    lines:
+      - ''
+      - '<gradient:#ff6b6b:#ffd93d><bold>        » GianAnnouncer «        </bold></gradient>'
+      - '<gray>  Welcome to the server, <yellow>%player_name%</yellow>!'
+      - '<gray>  Visit our website at <aqua><click:open_url:''https://example.com''>example.com</click></aqua>.'
+      - ''
+
+  'tips':
+    sound:
+      enabled: false
+      sound: 'ui.button.click'
+      volume: 1.0
+      pitch: 1.0
+    lines:
+      - ''
+      - '<yellow><bold>Server Tip</bold></yellow>'
+      - '<gray>Did you know? You can toggle announcements with <white>/ga toggle</white>.'
+      - ''

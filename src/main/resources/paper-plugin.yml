@@ -1,0 +1,15 @@
+name: GianAnnouncer
+version: '${project.version}'
+main: gg.gianluca.gianannouncer.GianAnnouncer
+description: A performant, configurable announcer plugin
+api-version: '1.21'
+folia-supported: true
+authors:
+  - gianluca
+
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+      join-classpath: true
